@@ -1,5 +1,5 @@
 pipeline{
-	agents any{
+	agents any
 	stages{
 		stage('Build'){
 			step{
@@ -16,6 +16,6 @@ pipeline{
 				echo "Testing...."
 				}
 			}
-}
+
 }
 }
